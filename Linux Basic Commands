@@ -1,0 +1,180 @@
+Linux Commands — Meaning and Purpose
+
+pwd — Print Working Directory
+o	Shows your current location in the filesystem.
+o	Example: pwd
+
+ls — List
+o	Lists files and directories.
+o	Example: ls -la
+
+cd — Change Directory
+o	Moves you into another directory.
+o	Example: cd Downloads
+
+cp — Copy
+o	Copies files or directories.
+o	Example: cp file.txt Backup/
+
+mv — Move
+o	Moves files or renames them.
+o	Example: mv old.txt new.txt
+
+rm — Remove
+o	Deletes files or directories.
+o	Example: rm file.txt
+
+mkdir — Make Directory
+o	Creates a new folder.
+o	Example: mkdir Projects
+
+rmdir — Remove Directory
+o	Removes an empty folder.
+o	Example: rmdir OldFolder
+
+cat — Concatenate
+o	Displays file contents.
+o	Originally used to combine multiple files.
+o	Example: cat notes.txt
+
+touch — Create/Update File Timestamp
+o	Creates an empty file or updates its timestamp.
+o	Example: touch report.txt 
+
+echo — Echo (repeat/display)
+o	Prints text or variables.
+o	Example: echo "Hello Linux"
+
+man — Manual
+o	Opens documentation for a command.
+o	Example: man ls
+
+find — Find
+o	Searches for files and directories.
+o	Example: find /home -name notes.txt
+
+grep — Global Regular Expression Print
+o	Searches text for patterns.
+o	Example: grep "error" logfile.txt
+
+head — Head
+o	Shows the first lines of a file.
+o	Example: head file.txt
+
+tail — Tail
+o	Shows the last lines of a file.
+o	Common for monitoring logs.
+o	Example: tail -f /var/log/syslog
+
+wc — Word Count
+o	Counts lines, words, and characters.
+o	Example: wc file.txt
+
+sort — Sort
+o	Arranges text alphabetically or numerically.
+o	Example: sort names.txt
+
+uniq — Unique
+o	Removes duplicate lines.
+o	Example: uniq users.txt
+
+diff — Difference
+o	Compares two files.
+o	Example: diff file1.txt file2.txt
+
+Permissions and Ownership
+chmod — Change Mode
+o	Changes file permissions.
+o	Example: chmod +x script.sh
+
+chown — Change Owner
+o	Changes file ownership.
+o	Example: sudo chown user file.txt
+
+chgrp — Change Group
+o	Changes the group owner of a file.
+o	Example: chgrp developers file.txt
+Processes and System Monitoring
+
+ps — Process Status
+o	Shows running processes.
+o	Example: ps aux
+
+top — Top Processes
+o	Displays live system processes and resource usage.
+o	Example: top
+
+kill — Kill Process
+o	Sends a signal to stop a process.
+o	Example: kill 1234
+
+systemctl — System Control
+o	Manages system services.
+o	Example: systemctl status ssh
+
+Storage and Disks
+df — Disk Free
+o	Shows available disk space.
+o	Example: df -h
+
+du — Disk Usage
+o	Shows space used by files/directories.
+o	Example: du -sh Downloads/
+
+mount — Mount
+o	Attaches a filesystem.
+o	Example: mount /dev/sdb1 /mnt
+
+umount — Unmount
+o	Detaches a filesystem.
+o	Example: sudo umount /mnt
+
+Users and System Information
+whoami — Who Am I
+o	Shows the current logged-in user.
+o	Example: whoami
+
+who — Who is logged in
+o	Shows active users.
+o	Example: who
+
+uname — Unix Name
+o	Shows system information.
+o	Example: uname -a
+
+hostname — Host Name
+o	Shows the computer name.
+o	Example: hostname
+
+
+Networking
+ip — Internet Protocol
+o	Shows or manages network settings.
+o	Example:ip addr
+
+ping — Packet Internet Groper
+o	Tests network connectivity.
+o	Example: ping google.com
+
+ssh — Secure Shell
+o	Remote login to another machine.
+o	Example: ssh user@server
+
+scp — Secure Copy
+o	Copies files over SSH.
+o	Example: scp file.txt user@server:/home/user
+
+
+Memory Tricks
+·	pwd → "Where am I?" → Print Working Directory 
+·	ls → "List what is here" 
+·	cd → "Change where I am" 
+·	cp → "Copy this" 
+·	mv → "Move this" 
+·	rm → "Remove this" 
+·	ps → "Process Status" 
+·	df → "Disk Free space" 
+·	du → "Disk Used space" 
+·	chmod → "Change mode/permissions" 
+·	chown → "Change owner"
+
